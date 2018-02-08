@@ -26,8 +26,39 @@ Some examples of the ban command are:
 
 You'll notice that the reason and time are optional in the command. Bans with no time given are permanent.
 
+Permission: `maxbans.ban`
+
 ## Mute
 This command mutes a user. A muted user can't speak in public chat. If you want to prevent the player from using commands, you can configure it in the [Config.yml](Configuration) file. Just list the commands you want to be blocked when a player is muted, such as:
 ```yml
 ["me", "say", "broadcast", "whisper", "tell"]
 ```
+
+Permission: `maxbans.mute`
+
+## IP Ban
+This command works similar to the [Ban Command](#Ban) by preventing a player from joining. It also bans the players IP address, preventing anyone who uses the same address from joining. This usually means that anyone in the same house, building or school won't have access to your server until the ban is lifted. If you wish to simply ban an address and not a player, you can do so by specifying the address instead of the players name. You can lift the ban using the [Unban Command](#Unban).
+
+Some examples of the IP ban command are:
+```
+/ipban Merlin 5 hours Wizards are not allowed
+/ipban Merlin Wizards are not allowed
+/ipban 123.45.6.101 Wizards are not allowed
+```
+
+By banning a player explicitly, if even their address changes, they will continue to be banned.  Beware that this command doesn't work very well against players who receive [dynamic ip](https://www.iplocation.net/static-vs-dynamic-ip-address).
+
+Permission: `maxbans.ipban`
+
+## IP Mute
+This command works similar to the [Mute](#Mute) and [Ban](#Ban) commands. It prevents anyone from a targeted address from chatting. You can lift a mute by using the [Unmute Command](#Unmute). Examples of this command are:
+```
+/mute Merlin 5 hours No spellcasting!
+/mute Merlin No spellcasting!
+/mute 123.45.6.101 No spellcasting!
+```
+
+Permission: `maxbans.ipmute`
+
+## Warn
+The warn command is a tricky one.
