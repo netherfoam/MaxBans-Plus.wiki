@@ -61,4 +61,5 @@ This command works similar to the [Mute](#Mute) and [Ban](#Ban) commands. It pre
 Permission: `maxbans.ipmute`
 
 ## Warn
-The warn command is a tricky one.
+The warn command is a tricky one and requires some [Config.yml](#Configuration) setup first. The command gives a player a warning. The punishment is determined by how many warnings the player has
+
