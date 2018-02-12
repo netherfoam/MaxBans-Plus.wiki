@@ -20,9 +20,11 @@ The warn command is a tricky one and requires some [Config.yml](#Configuration) 
 ```
 /warn Gandalf Blocking the passage
 Gandalf was warned by Console. Reason: Blocking the passage
+
 /warn Gandalf Still blocking the passage
 Gandalf was warned by Console. Reason: Still blocking the passage
 Gandalf was kicked by Console. Reason: Still blocking the passage (Warning #2)
+
 /warn Gandalf Stop blocking the passage
 Gandalf was banned by Console for 1 hour. Reason: Stop blocking the passsage (Warning #3)
 ```
