@@ -104,3 +104,46 @@ This command can be used to lift an existing mute on a player or IP address. Mut
 Note that, if the player is bmuted through an IP ban, the IP ban will be lifted
 
 Permission: `maxbans.unmute`
+
+## Kick
+This command kicks the player from the server with an optional message. The player may rejoin immediately. Kicks can be dealt by using:
+```
+/kick Gandalf Wizarding is not allowed
+```
+
+A kick can only target a player and not an IP address, at present.
+
+## IP Lookup
+The address lookup command provides the moderator with useful information to discover the identity of a player. It gives them access to the address, ban and mute status, warning history and country of the player in question. They can also view accounts which use the same IP address. Usage looks like:
+
+```
+/iplookup Gandalf
+/iplookup 123.45.62.101
+```
+
+* **Note**: You can configure the format of this message inside messages.yml
+
+Permission: `maxbans.iplookup`
+
+## Lockdown
+The lockdown command prevents players from joining the server. It's a useful manual-defence tool against bot attacks and helps assist when setting up a server initially. There are four modes for this:
+
+Mode | Effect
+-|-
+Off | Anyone can join
+New | Accounts created in the last 30 minutes can't join
+Join | Users who are currently playing can continue to play. Players can't reconnect though.
+All | All users are kicked and nobody may rejoin. May only be done from the console
+
+Permission: `maxbans.lockdown`
+
+## History
+The history command lets a user view all the historical actions performed on a player or address. The player is optional, or can be replaced with an IP address. A page number can also be used as the second argument. Usage works like this:
+```
+/history
+/history Gandalf
+/history 123.45.62.101
+/history Gandalf 2
+```
+
+Permission: `maxbans.history`
