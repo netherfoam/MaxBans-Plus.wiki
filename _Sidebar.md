@@ -1,6 +1,6 @@
 * [Command Summary](Command_Summary)
-  * [Ban](Bans)
-  * [Mute](Mutes)
+  * [Bans](Bans)
+  * [Mutes](Mutes)
   * [Kick](Kick)
   * [Warn](Warn)
   * [History](History)
