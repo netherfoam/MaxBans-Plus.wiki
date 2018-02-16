@@ -1,4 +1,4 @@
-### Notifications
+# Notifications
 MaxBans will notify you when things occur via chat. There are three types of permissions
 to control this:
 
