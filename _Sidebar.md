@@ -1,4 +1,4 @@
 * [Command Summary](Command_Summary)
-  * [Ban](Ban)
+  * [Ban](Bans)
   * [Mute](Mute)
   * [Kick](Kick)
