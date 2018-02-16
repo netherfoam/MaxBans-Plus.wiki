@@ -6,4 +6,7 @@
   * [History](History)
   * [IP Lookup](IP_Lookup)
   * [Lockdown](Lockdown)
+* [Installation](Installation)
 * [Configuration](Configuration)
+* Notes
+  * [Notifications](Notifications)
