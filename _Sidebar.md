@@ -8,5 +8,4 @@
   * [Lockdown](Lockdown)
 * [Installation](Installation)
 * [Configuration](Configuration)
-* Notes
-  * [Notifications](Notifications)
+* [Notifications](Notifications)
