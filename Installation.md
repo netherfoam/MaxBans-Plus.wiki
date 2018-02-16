@@ -6,4 +6,4 @@
   * Stop the server
   * Edit the config files in `plugins/MaxBansPlus/`
 
-The configuration explanation can be found [here](config.md).
+The configuration explanation can be found [here](Conf).
