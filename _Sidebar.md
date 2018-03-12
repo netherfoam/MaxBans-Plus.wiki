@@ -8,4 +8,5 @@
   * [Lockdown](Lockdown)
 * [Installation](Installation)
 * [Configuration](Configuration)
+* [Quiet Commands](Quiet-Commands)
 * [Notifications](Notifications)
