@@ -4,14 +4,18 @@ This command mutes a user. A muted user can't speak in public chat. If you want 
 ["me", "say", "broadcast", "whisper", "tell"]
 ```
 
+Examples of this command are:
+```
+/mute Merlin 5 hours No spellcasting!
+/mute Merlin No spellcasting!
+```
+
 Permission: `maxbans.mute`
 
 ## IP Mute
 This command works similar to the [Mute](#Mute) and [Ban](#Ban) commands. It prevents anyone from a targeted address from chatting. You can lift a mute by using the [Unmute Command](#Unmute). Examples of this command are:
 ```
-/mute Merlin 5 hours No spellcasting!
-/mute Merlin No spellcasting!
-/mute 123.45.6.101 No spellcasting!
+/ipmute 123.45.6.101 No spellcasting!
 ```
 
 Permission: `maxbans.ipmute`
