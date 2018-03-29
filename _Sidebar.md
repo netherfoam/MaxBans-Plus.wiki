@@ -10,3 +10,5 @@
 * [Configuration](Configuration)
 * [Quiet Commands](Quiet-Commands)
 * [Notifications](Notifications)
+* Frequently Asked
+  * [Bukkit Versions](Bukkit-Versions)
