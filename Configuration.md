@@ -105,6 +105,8 @@ warnings:
    duration: "3 days"
 ```
 
+### Chat Commands
+
 ```yml
 chat-commands: []
 ```
