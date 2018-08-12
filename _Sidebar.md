@@ -12,3 +12,4 @@
 * [Notifications](Notifications)
 * Frequently Asked
   * [Bukkit Versions](Bukkit-Versions)
+  * [IDEA Configuration](IDEA-Configuration)
