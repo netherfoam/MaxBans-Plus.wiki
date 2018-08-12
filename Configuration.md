@@ -57,6 +57,8 @@ database:
    password: "password"
 ```
 
+* **Notice**: Only MySQL 5.6 and 5.7 are supported. The plugin is confirmed to be broken MySQL 5.5 and below.
+
 ## Offline Mode
 
 Offline mode allows you to override the way players are identified. A server which is online identifies players by their
