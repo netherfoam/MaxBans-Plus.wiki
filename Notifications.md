@@ -2,8 +2,6 @@
 MaxBans will notify you when things occur via chat. There are three types of permissions
 to control this:
 
----
-
 ## Broadcast Messages
 `maxbans.broadcast` is the permission node required to see server-wide messages from MaxBans.
 For example, if a user was banned, everyone with this permission who is currently online will be told that
